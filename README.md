@@ -1,31 +1,17 @@
-# 📊 Desafio Power BI - DIO - Sample Financials
+# Dashboard financeiro em Power BI
 
-Projeto desenvolvido como parte do desafio da DIO para criação de um relatório no Power BI usando o conjunto de dados **Sample Financials**.
+Projeto de portfólio desenvolvido no desafio da DIO com o conjunto de dados **Sample Financials**. O painel permite comparar receita e lucro e explorar vendas por ano e país.
 
-## 🎯 Objetivo
+**[Ver relatório em PDF](./desafio%20de%20projeto.pdf)** · [Abrir pasta do arquivo Power BI](./relatorio)
 
-- Criar um relatório interativo e visualmente atrativo com duas páginas.
-- Aplicar boas práticas de layout, botões de navegação, segmentadores e indicadores visuais.
-- Publicar o relatório no Power BI Service.
+## O que o relatório mostra
 
-## 🗂️ Estrutura do Projeto
+- Indicadores de receita e lucro.
+- Gráficos de barras, linhas e setores, além de mapa.
+- Filtros por ano e país e navegação entre páginas por botões.
 
-- `data/`: Contém o arquivo Excel utilizado no relatório.
-- `relatorio/`: Arquivo `.pbix` com o projeto Power BI.
+## Como visualizar
 
-## 📌 Funcionalidades Implementadas
+Abra o PDF para ver o resultado sem instalar nada. Para usar os filtros interativos, baixe o arquivo `.pbix` da pasta `relatorio` e abra no Power BI Desktop. A base Excel está na pasta `data`.
 
-- Navegação com botões entre páginas
-- Segmentação por Ano e País (modo botão com imagem)
-- Indicadores de KPI (Lucro, Receita, etc)
-- Gráficos de barra, pizza, linha e mapa
-- Layout customizado com objetos visuais e imagens
-
-## 🔗 Link para o relatório publicado
-
-⚠️ Ainda não publicado no Power BI Service, pois não possuo acesso no momento.  
-📥 No entanto, o relatório `.pbix` pode ser baixado e visualizado localmente através do Power BI Desktop, ou pelo link do pdf: [ Clique Aqui ](https://github.com/gildemardiniz/dio-powerbi-financial-project/blob/main/desafio%20de%20projeto.pdf).
-
-## 👩‍💻 Dados e Referência
-
-- Base de dados disponível em: [Repositório da Juliana Zanelatto](https://github.com/julianazanelatto/power_bi_analyst)
+Referência da base: [repositório de Juliana Zanelatto](https://github.com/julianazanelatto/power_bi_analyst).
